@@ -1,0 +1,54 @@
+Copyright (c) 2026 chronocat contributors
+
+Code: index.html, build/, checks/ and tools/ are licensed under the PolyForm
+Noncommercial License 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0
+(SPDX: PolyForm-Noncommercial-1.0.0). Commercial use needs the owner's
+written permission. Copies of the code received before this licence was set
+(2026-11-10) under the MIT licence keep MIT.
+
+Entries and text: the entries in data/, the page's text and the files in
+docs/ are licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/.
+Entry wording adapts Wikipedia, which is CC BY-SA 4.0, so the same terms
+carry on. Commercial reuse of the entries and text is allowed under those
+terms: credit this page, link the licence, and share changes alike.
+
+Name and logo: assets/logo.svg, assets/logo-anim.svg and assets/favicon.svg
+are licensed under Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International (CC BY-NC-ND 4.0), https://creativecommons.org/licenses/by-nc-nd/4.0/.
+The name "chronocat" and the logo identify this project. No licence above
+grants their use on products for sale, or as the name or logo of a fork.
+
+Third-party parts keep their own licences, not the ones above:
+
+- assets/borders.js, assets/clio.js: Cliopatria borders (Seshat Global
+  History Databank), CC BY 4.0.
+- assets/paleo.js: plate model data (Merdith et al. 2021, Cao et al. 2024),
+  CC BY 4.0.
+- assets/world.js, assets/lens.js: Natural Earth, public domain.
+- assets/img/, assets/sil/: Wikimedia Commons images and PhyloPic
+  silhouettes, each under the licence or status its entry's img names
+  (CC0, public domain, Commons' "Copyrighted free use", CC BY or CC BY-SA;
+  never NonCommercial or NoDerivatives), credited there with a link to its
+  Commons or PhyloPic page. Flags, coats of arms, seals and logos can also
+  carry rights no copyright licence covers, such as trademarks and laws on
+  official insignia; clearing those is the reuser's to do. A composite of
+  PhyloPic silhouettes made by build/composite.py is licensed under Creative
+  Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0),
+  https://creativecommons.org/licenses/by-nc/4.0/; its sources are CC0 or
+  CC BY only, whose terms allow that, and each keeps its own licence,
+  credited in the entry's img.
+- Lucide icons, ISC; d3 and topojson, ISC; Sortable, MIT.
+- The iucn key in data/: the assessment year and the assessment id its
+  Sources link is built from are IUCN Red List Data under the IUCN Red List
+  Terms and Conditions of Use (https://www.iucnredlist.org/terms/terms-of-use),
+  non-commercial use only. The category code carries no IUCN restriction
+  (those terms, section 3). Cite as: IUCN 2026. The IUCN Red List of
+  Threatened Species. Version 2026-2. https://www.iucnredlist.org. Accessed
+  on 11 December 2026. The bulk export the values were read from is not
+  published, as those terms forbid.
+- The gen key in data/: genome assembly values from NCBI Datasets. NCBI
+  places no restriction on their use
+  (https://www.ncbi.nlm.nih.gov/home/about/policies/).
+- Values taken from the Paleobiology Database or the Catalogue of Life
+  (each CC BY 4.0) cite it in the entry's sources.
