@@ -1,0 +1,28 @@
+window.ELI5 = window.ELI5 || {};
+ELI5.life = {
+"d14":{"t":"Bird and close old kin make winged dinosaur group. Other dinosaur all die, but bird live on. So bird still dinosaur.","h":"38d67e90"},
+"d17":{"t":"Big plant-eater with long neck, one of most common early dinosaur. So many bones in Swabia that people nickname beast \"Swabian dragon\".","h":"0abd0e2c"},
+"k34":{"t":"One big group of cat-like beast and dog-like beast. Split two ways: cat side and dog side.","h":"2ebea2d0"},
+"k36":{"t":"Dog side of meat-eater group: dog, bear, weasel, seal and kin. First ones climb trees and look like marten. Seal swim in sea, yet still count as dog side.","h":"fc7c8c75"},
+"k38":{"t":"Oldest one known from wolf, dog and fox group. Small, look like fox, long thin jaw.","h":"e2fc1421"},
+"k43":{"t":"Meat-eater with pouch in old Australia. For its size, bite harder than any other mammal ever. Name say lion, but closer kin to wombat.","h":"36aa002e"},
+"k47":{"t":"Pouch meat-eater from Riversleigh in old Australia, kin of thylacine but smaller. People first file it as thylacine kind. Later people move it to own group.","h":"04de354b"},
+"k2":{"t":"Cat about size of cougar. Living cats and sabre-tooth cats both come from this bunch. First cat to reach North America. Name cover loose bunch of early cats, not one true kind.","h":"49a65c25"},
+"k3":{"t":"Sabre-tooth cats, long sword teeth. Top hunters long ago across Africa, Eurasia and North America, while kin of living cats stay mostly small. Last ones, Smilodon and Homotherium, die out with many big beasts.","h":"9c863c6e"},
+"k60":{"t":"Small cats: all living cats outside big cats. Likely come from early cats called Pseudaelurus. Name say small, yet cheetah and cougar count too.","h":"91b552cf"},
+"k23":{"t":"Spotted wild cat, middle size, of Americas. Live from south-west United States down to north Argentina. People long think margay cat its sister. Gene study say no.","h":"04e93a27"},
+"lf6":{"t":"Living things with nucleus in cell: animals, plants, fungi, more. Old cell take in bacterium, which stay inside and become power maker. That join start them all. Guest turn into part.","h":"ff1c9cfd"},
+"lf38":{"t":"Soft animals with no backbone: snails, clams, squid, octopus. Early ones carry shells rather like snail shells. Same big group hold slow clam and clever octopus.","h":"59828cc4"},
+"lf7":{"t":"Life made of many cells, more than one cell type. Oldest complex one: red alga Bangiomorpha, also oldest known sign of sex. Many-cell body not start just once: it start again and again.","h":"d7e69791"},
+"lf10":{"t":"Animals with backbone and skull. Oldest ones small fish with no jaws, like Haikouichthys. Far cousin, acorn worm, keep no backbone at all.","h":"748cb434"},
+"lf419":{"t":"Tribe of African apes: humans, chimpanzees, bonobos and old fossil kin. Some scholars use word hominin only for human side, apart from chimpanzees. Same word, two reaches.","h":"7d856636"},
+"lf21":{"t":"Trilobite live in sea long, long time. Hard shell, three parts. Many kinds. Extinctions chop them down, again and again. Great Dying take last one. So strong so long, still gone.","h":"00610f1b"},
+"lf22":{"t":"Sea scorpion: not true scorpion. Jointed water hunter. Armoured fish spread, swimming kinds shrink. Late Devonian extinction hit them hard. Last ones die in Great Dying or before. Name say scorpion, truth say otherwise.","h":"f5795d0d"},
+"k50":{"t":"Binturong: civet cousin from Asia. Live up in trees. Thick black coat, tail that grip branches. Only living kind in own group.","h":"c27bf0c5"},
+"k51":{"t":"Bear: big heavy body, short tail, long nose. Come from meat eater family, yet most eat plants too. All bears alive now come from old kind, Ursavus.","h":"27f9357f"},
+"k52":{"t":"Hyena look like dog. Real kin closer to cat. Some crush bone, aardwolf eat termites. Porcupine quills sometimes kill hyena.","h":"b881318c"},
+"k54":{"t":"Seals, sea lions, walruses: meat eaters with flippers for feet. Live in water and on land. Come ashore, but home mostly sea.","h":"6455c805"},
+"k57":{"t":"Golden jackal: middle size dog cousin, look like wolf. Live in Europe and Asia. Same job there as coyote in North America.","h":"d3477eae"},
+"k58":{"t":"Coyote: wild dog of North America, smaller than grey wolf. Same job as golden jackal in Eurasia. Wang and Tedford say: come from old coyote-like Eucyon.","h":"d929a7cc"},
+"lf50":{"t":"Lamp shell: sea animal in two shells, look like clam, not close kin. Feed with tentacles. Great Dying cut them down, and they never grow back same.","h":"30c7827d"}
+};
